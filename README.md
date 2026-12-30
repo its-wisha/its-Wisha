@@ -4,7 +4,6 @@
 
 - 🔭 I’m currently working on CoRecruit’s mobile (Android and iOS), desktop and web apps
 - 🌱 I’m currently learning more Swift and TypeScript
-- 👯 I’m looking to collaborate on mobile, desktop and web apps built with Kotlin and TypeScript
 - 💬 Ask me about Kotlin Multiplatform, Compose, TypeScript, in-app calling and audio recording
 - 📫 How to reach me: [@its-wisha](https://github.com/its-wisha) on GitHub
 - ⚡ Fun fact: Claude is my best friend 🤖💜✨
