@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="216" viewBox="0 0 480 216" role="img" aria-label="Wisha Ahmed's GitHub stats: grade A, 96% of PRs merged, 641 commits, 142 PRs, 137 merged, 78 reviewed, 6 repositories" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x=".5" y=".5" width="479" height="215" rx="6" fill="#1a1b27" stroke="#3b3d57"/>
+<text x="25" y="36" font-size="18" font-weight="600" text-anchor="start" fill="#70a5fd">Wisha Ahmed's GitHub Stats</text>
+<text x="25" y="55" font-size="12" font-weight="400" text-anchor="start" fill="#9aa0bf">2 Jun 2026 – 31 Dec 2026</text>
+<g transform="translate(25 72)" fill="none" stroke="#bf91f3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><path d="M0 8h5M11 8h5"/></g>
+<text x="52" y="85" font-size="14" font-weight="600" text-anchor="start" fill="#e6e9f5">Total Commits:</text>
+<text x="200" y="85" font-size="14" font-weight="700" text-anchor="start" fill="#38bdae">641</text>
+<g transform="translate(25 99)" fill="none" stroke="#bf91f3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="3" r="2"/><circle cx="4" cy="13" r="2"/><circle cx="12" cy="13" r="2"/><path d="M4 5v6M12 11V6a3 3 0 0 0-3-3H8M10 1L8 3l2 2"/></g>
+<text x="52" y="112" font-size="14" font-weight="600" text-anchor="start" fill="#e6e9f5">Total PRs:</text>
+<text x="200" y="112" font-size="14" font-weight="700" text-anchor="start" fill="#38bdae">142</text>
+<g transform="translate(25 126)" fill="none" stroke="#bf91f3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="3" r="2"/><circle cx="4" cy="13" r="2"/><circle cx="12" cy="8" r="2"/><path d="M4 5v6M4 5c0 2 3 3 6 3"/></g>
+<text x="52" y="139" font-size="14" font-weight="600" text-anchor="start" fill="#e6e9f5">Merged PRs:</text>
+<text x="200" y="139" font-size="14" font-weight="700" text-anchor="start" fill="#38bdae">137</text>
+<g transform="translate(25 153)" fill="none" stroke="#bf91f3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8s2.5-5 7-5 7 5 7 5-2.5 5-7 5-7-5-7-5z"/><circle cx="8" cy="8" r="2"/></g>
+<text x="52" y="166" font-size="14" font-weight="600" text-anchor="start" fill="#e6e9f5">Reviewed PRs:</text>
+<text x="200" y="166" font-size="14" font-weight="700" text-anchor="start" fill="#38bdae">78</text>
+<g transform="translate(25 180)" fill="none" stroke="#bf91f3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14V3a1.500 1.500 0 0 1 1.500-1.500H13v10H4.500A1.500 1.500 0 0 0 3 13a1.500 1.500 0 0 0 1.500 1.500H13v-3"/></g>
+<text x="52" y="193" font-size="14" font-weight="600" text-anchor="start" fill="#e6e9f5">Contributed to:</text>
+<text x="200" y="193" font-size="14" font-weight="700" text-anchor="start" fill="#38bdae">6</text>
+<g fill="none" stroke-width="7"><circle cx="385" cy="113" r="42" stroke="#2c3150"/><circle cx="385" cy="113" r="42" stroke="#70a5fd" stroke-linecap="round" stroke-dasharray="254.6 263.9" transform="rotate(-90 385 113)"/></g>
+<text x="385" y="119" font-size="32" font-weight="700" text-anchor="middle" fill="#38bdae">A</text>
+<text x="385" y="137" font-size="12" font-weight="600" text-anchor="middle" fill="#9aa0bf">96%</text>
+<text x="385" y="178" font-size="12" font-weight="400" text-anchor="middle" fill="#9aa0bf">PRs merged</text>
+</svg>

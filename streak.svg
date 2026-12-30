@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="877 contributions, current streak 11 days, longest streak 11 days" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x=".5" y=".5" width="479" height="199" rx="6" fill="#1a1b27" stroke="#3b3d57"/>
+<path d="M160 28v144M320 28v144" stroke="#3b3d57"/>
+<text x="80" y="82" font-size="28" font-weight="700" text-anchor="middle" fill="#70a5fd">877</text>
+<text x="80" y="116" font-size="14" font-weight="400" text-anchor="middle" fill="#e6e9f5">Total Contributions</text>
+<text x="80" y="146" font-size="12" font-weight="400" text-anchor="middle" fill="#9aa0bf">2 Jun 2026 – Present</text>
+<path d="M256.3 38.5A40 40 0 1 1 223.7 38.5" fill="none" stroke="#bf91f3" stroke-width="5" stroke-linecap="round"/>
+<path transform="translate(229 21) scale(.92)" fill="#38bdae" d="M13.500.67s.74 2.650.74 4.800c0 2.060-1.350 3.730-3.410 3.730-2.070 0-3.630-1.670-3.630-3.730l.03-.36C5.210 7.510 4 10.620 4 14c0 4.420 3.580 8 8 8s8-3.580 8-8C20 8.610 17.410 3.800 13.500.67zM11.710 19c-1.780 0-3.220-1.400-3.220-3.140 0-1.620 1.050-2.760 2.810-3.120 1.770-.36 3.600-1.210 4.620-2.580.39 1.290.59 2.650.59 4.040 0 2.650-2.150 4.800-4.800 4.800z"/>
+<text x="240" y="85" font-size="28" font-weight="700" text-anchor="middle" fill="#70a5fd">11</text>
+<text x="240" y="142" font-size="14" font-weight="700" text-anchor="middle" fill="#38bdae">Current Streak</text>
+<text x="240" y="165" font-size="12" font-weight="400" text-anchor="middle" fill="#9aa0bf">20 Dec – 30 Dec</text>
+<text x="400" y="82" font-size="28" font-weight="700" text-anchor="middle" fill="#70a5fd">11</text>
+<text x="400" y="116" font-size="14" font-weight="400" text-anchor="middle" fill="#e6e9f5">Longest Streak</text>
+<text x="400" y="146" font-size="12" font-weight="400" text-anchor="middle" fill="#9aa0bf">20 Dec – 30 Dec</text>
+</svg>
